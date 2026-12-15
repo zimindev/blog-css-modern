@@ -1,0 +1,5 @@
+/* only inside .post, but not inside .comments */
+@scope (.post) to (.comments) {
+  a { text-decoration: underline; }
+  img { border-radius: 8px; }
+}

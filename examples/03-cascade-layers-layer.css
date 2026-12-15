@@ -1,0 +1,9 @@
+@layer reset, components, utilities;
+
+@layer components {
+  #promo .button { color: white; }
+}
+
+@layer utilities {
+  .text-red { color: red; } /* wins, although it is only one class */
+}
